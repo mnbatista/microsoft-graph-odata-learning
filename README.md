@@ -148,3 +148,5 @@ Feedback, corrections, and new lab ideas are welcome through GitHub issues and p
 ## Disclaimer
 
 This is an independent community learning resource and is not official Microsoft documentation.
+
+<!-- GitHub Actions validation test -->
